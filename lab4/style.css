@@ -1,0 +1,4 @@
+body { font-family: Arial, sans-serif; max-width: 760px; margin: 20px auto; line-height: 1.5; }
+ul, ol { padding: 8px 8px 8px 32px; cursor: pointer; transition: .3s; }
+.buttons button { margin: 8px 4px 0 0; padding: 6px 12px; cursor: pointer; }
+#photo img { height: auto; }
