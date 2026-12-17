@@ -19,7 +19,7 @@ export default function App() {
         <h1>Завдання 1 — ЛР №4 на React</h1>
         <Header name="Кушнір Ілля Ігорович" group="ІС-42" />
         <Content />
-        <Image src="kyiv.svg" alt="Київ" />
+        <Image src="kyiv.jpg" alt="Київ" />
       </section>
       <section className="task">
         <h1>Завдання 2 — Галерея товарів</h1>

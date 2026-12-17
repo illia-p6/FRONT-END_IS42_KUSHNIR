@@ -17,7 +17,7 @@ const scale = f => { const i = img(); if (i) i.width = Math.max(60, Math.round(i
 document.getElementById('add').onclick = () => {
   if (img()) return;
   box.innerHTML = '<a href="https://kyivcity.gov.ua/" target="_blank" rel="noopener">' +
-    '<img src="img/kyiv.svg" alt="Київ" width="480"></a>';
+    '<img src="img/kyiv.jpg" alt="Київ" width="480"></a>';
 };
 document.getElementById('zoomIn').onclick = () => scale(1.2);
 document.getElementById('zoomOut').onclick = () => scale(1 / 1.2);
