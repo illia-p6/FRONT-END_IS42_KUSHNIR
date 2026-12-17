@@ -1,0 +1,7 @@
+body { font-family: Arial, sans-serif; margin: 24px; background: #f4f6fb; }
+h1 { font-size: 20px; }
+button { padding: 8px 18px; font-size: 16px; cursor: pointer; }
+#users { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 16px; }
+.card { width: 230px; padding: 16px; background: #fff; border-radius: 10px; box-shadow: 0 2px 8px #0002; text-align: center; }
+.card img { width: 110px; height: 110px; border-radius: 50%; }
+.card p { margin: 6px 0; font-size: 14px; }
