@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <title>Київ: Лавра, Батьківщина-Мати та Дніпро</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb36b"/><stop offset=".55" stop-color="#ffd9a0"/><stop offset="1" stop-color="#fff1d6"/></linearGradient>
+    <linearGradient id="river" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5d8fc4"/><stop offset="1" stop-color="#2c5a8c"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe27a"/><stop offset="1" stop-color="#c8901a"/></linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#sky)"/>
+  <circle cx="640" cy="120" r="46" fill="#fff4c9" opacity=".9"/>
+  <path d="M0 300 Q120 210 260 250 T520 230 T800 260 V340 H0Z" fill="#6f9a4e"/>
+  <path d="M0 320 Q160 270 330 300 T800 290 V360 H0Z" fill="#4f7d37"/>
+  <!-- Батьківщина-Мати -->
+  <g fill="#9aa4ad" stroke="#6d7780" stroke-width="1.5">
+    <rect x="585" y="230" width="40" height="40"/>
+    <path d="M596 230 L600 150 L612 150 L616 230Z"/>
+    <circle cx="606" cy="142" r="8"/>
+    <path d="M612 150 L640 90 L645 93 L618 156Z"/>
+    <path d="M639 93 L637 60 L643 60 L645 92Z"/>
+    <path d="M598 165 L572 140 L566 150 L596 178Z"/>
+    <ellipse cx="566" cy="146" rx="9" ry="13"/>
+  </g>
+  <!-- Лавра: дзвіниця і собор -->
+  <g stroke="#8c7a5f" stroke-width="1.5">
+    <rect x="215" y="170" width="34" height="90" fill="#fbf6ea"/>
+    <rect x="221" y="135" width="22" height="38" fill="#fbf6ea"/>
+    <path d="M221 135 Q232 98 243 135Z" fill="url(#gold)"/>
+    <line x1="232" y1="104" x2="232" y2="84" stroke="#c8901a" stroke-width="3"/>
+    <line x1="226" y1="90" x2="238" y2="90" stroke="#c8901a" stroke-width="3"/>
+    <rect x="270" y="205" width="120" height="58" fill="#fbf6ea"/>
+    <rect x="312" y="178" width="36" height="30" fill="#fbf6ea"/>
+    <path d="M308 180 Q330 132 352 180Z" fill="url(#gold)"/>
+    <path d="M272 208 Q285 182 298 208Z M362 208 Q375 182 388 208Z" fill="url(#gold)"/>
+    <line x1="330" y1="140" x2="330" y2="118" stroke="#c8901a" stroke-width="3"/>
+  </g>
+  <g fill="#7d6a4e"><rect x="290" y="225" width="10" height="18" rx="5"/><rect x="325" y="225" width="10" height="18" rx="5"/><rect x="360" y="225" width="10" height="18" rx="5"/><rect x="227" y="190" width="10" height="20" rx="5"/></g>
+  <!-- Дніпро і міст -->
+  <rect y="340" width="800" height="110" fill="url(#river)"/>
+  <g stroke="#e9eef3" stroke-width="2" fill="none" opacity=".5"><path d="M40 380 h80 M220 400 h120 M480 375 h90 M620 415 h110 M90 430 h70"/></g>
+  <path d="M430 330 Q560 250 690 330" stroke="#d9dde2" stroke-width="5" fill="none"/>
+  <rect x="380" y="328" width="360" height="9" fill="#b7bec6"/>
+  <g stroke="#d9dde2" stroke-width="2"><line x1="480" y1="303" x2="480" y2="330"/><line x1="520" y1="287" x2="520" y2="330"/><line x1="560" y1="282" x2="560" y2="330"/><line x1="600" y1="287" x2="600" y2="330"/><line x1="640" y1="303" x2="640" y2="330"/></g>
+  <text x="24" y="430" font-family="Georgia, serif" font-size="30" fill="#fff" font-weight="bold">Київ</text>
+</svg>

@@ -1,0 +1,10 @@
+body { font-family: Arial, sans-serif; max-width: 860px; margin: 20px auto; line-height: 1.5; padding: 0 12px; }
+.task { margin-bottom: 32px; }
+h1 { font-size: 20px; border-bottom: 2px solid #ddd; }
+ul, ol { padding: 8px 8px 8px 32px; cursor: pointer; transition: .3s; }
+.buttons button { margin: 8px 4px 0 0; padding: 6px 12px; cursor: pointer; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 16px; }
+.card { padding: 16px; border-radius: 10px; box-shadow: 0 2px 8px #0002; text-align: center; }
+.card img { width: 96px; height: 96px; }
+.card h3 { margin: 8px 0 4px; }
+.card p { margin: 0; color: #e63946; font-weight: bold; }
