@@ -34,9 +34,7 @@ npm run build    # збірка у lab7/dist (саме її показує GitHu
 
 ## Публікація
 
-1. Репозиторій: https://github.com/illia-p6/FRONT-END_IS42_KUSHNIR
-2. У цій папці виконати `bash publish.sh https://github.com/illia-p6/FRONT-END_IS42_KUSHNIR.git` — скрипт робить окремий коміт і тег (`lab1`…`lab8`) для кожної лаби та пушить усе.
-3. Settings → Pages → Source: *Deploy from a branch*, гілка `main`, папка `/ (root)`.
-   Сайти будуть доступні за адресами `https://illia-p6.github.io/FRONT-END_IS42_KUSHNIR/lab1/` … `lab8/`, React — `lab7/dist/`.
+Кожна лабораторна — окремий коміт у гілці `main` («Лабораторна робота №N»).
+Сайти (GitHub Pages, гілка `main`, папка `/`): `https://illia-p6.github.io/FRONT-END_IS42_KUSHNIR/lab1/` … `lab8/`, React — `lab7/dist/`.
 
 Іконки товарів і кроків (ЛР 7, 8) — [Twemoji](https://github.com/jdecked/twemoji), ліцензія CC-BY 4.0.
