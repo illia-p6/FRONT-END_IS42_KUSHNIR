@@ -1,0 +1,24 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 30px 0; background: #c0c0c0; font: 16px Arial, sans-serif; }
+.page { width: 70%; margin: 0 auto; padding: 4%; background: #fff; }
+.block { color: #333; text-align: center; }
+.block h2, .block span { font-weight: bold; }
+.img img { display: block; width: 100%; height: 160px; object-fit: cover; }
+.img span { display: block; padding: 6px; }
+header { background: #6cf24f; }
+aside { background: #8f8ff5; padding: 10px; }
+main { background: #ade3f3; padding: 10px; }
+main img { height: 260px; }
+footer { background: #fbf3b3; padding: 4px; }
+.nav { text-align: center; }
+
+/* Завдання 1: float */
+.float aside { float: left; width: 25%; min-height: 320px; }
+.float main { float: left; width: 75%; min-height: 320px; }
+.float footer { clear: both; }
+.float .middle::after { content: ""; display: block; clear: both; }
+
+/* Завдання 2: flex */
+.flex .middle { display: flex; }
+.flex aside { width: 25%; }
+.flex main { width: 75%; }
